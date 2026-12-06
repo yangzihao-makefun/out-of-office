@@ -9,8 +9,13 @@ ENTRY = (
 )
 
 
+def get_reply() -> str:
+    """Return the out-of-office auto-reply."""
+    return ENTRY
+
+
 def main() -> None:
-    print(ENTRY)
+    print(get_reply())
 
 
 if __name__ == "__main__":
